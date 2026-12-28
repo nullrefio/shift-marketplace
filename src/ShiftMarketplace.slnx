@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/artifacts/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="Nullref.ShiftMarketplace.DataStorage.Migrations/Nullref.ShiftMarketplace.DataStorage.Migrations.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.DataStorage.Services.Core/Nullref.ShiftMarketplace.DataStorage.Services.Core.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.DataStorage.Services.Core.Tests/Nullref.ShiftMarketplace.DataStorage.Services.Core.Tests.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.DataStorage/Nullref.ShiftMarketplace.DataStorage.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Domain.Types/Nullref.ShiftMarketplace.Domain.Types.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Infrastructure/Nullref.ShiftMarketplace.Infrastructure.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Infrastructure.Tests/Nullref.ShiftMarketplace.Infrastructure.Tests.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Integrations.CredentialVault/Nullref.ShiftMarketplace.Integrations.CredentialVault.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Integrations.Documents/Nullref.ShiftMarketplace.Integrations.Documents.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Integrations.Notifications/Nullref.ShiftMarketplace.Integrations.Notifications.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.Integrations.Timesheets/Nullref.ShiftMarketplace.Integrations.Timesheets.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.MockData/Nullref.ShiftMarketplace.MockData.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.MockData.TestHarness/Nullref.ShiftMarketplace.MockData.TestHarness.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.WebsiteApi/Nullref.ShiftMarketplace.WebsiteApi.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.WebsiteApi.Tests/Nullref.ShiftMarketplace.WebsiteApi.Tests.csproj" />
+  <Project Path="Nullref.ShiftMarketplace.WebsiteApi.ValidatorTests/Nullref.ShiftMarketplace.WebsiteApi.ValidatorTests.csproj" />
+</Solution>

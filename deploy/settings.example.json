@@ -1,0 +1,7 @@
+{
+  "server": "ubuntu@203.0.113.10",
+  "sshKey": "C:\\path\\to\\your-key.pem",
+  "remoteDir": "shiftmarketplace",
+  "domain": "",
+  "demoLogin": true
+}

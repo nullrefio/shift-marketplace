@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Nullref.ShiftMarketplace.WebsiteApi": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "api/swagger",
+      "applicationUrl": "http://localhost:6290",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

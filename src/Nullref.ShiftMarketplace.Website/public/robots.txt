@@ -1,0 +1,4 @@
+# Private site - not intended for search engines or any other crawler.
+# Do not crawl or index anything on this host.
+User-agent: *
+Disallow: /

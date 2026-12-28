@@ -1,0 +1,7 @@
+# Runtime-only image: no .NET SDK and no NuGet restore. deploy.ps1 already ran `dotnet publish` on a machine that can reach
+# the private Nullref* feed, so this copies the published app in.
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+COPY . .
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "Nullref.ShiftMarketplace.WebsiteApi.dll"]

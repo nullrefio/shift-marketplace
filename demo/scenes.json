@@ -1,0 +1,18 @@
+{
+  "baseUrl": "https://shiftmarketplace.cc",
+  "publicUrl": "shiftmarketplace.cc",
+  "accent": "#2457d6",
+  "viewport": { "width": 1440, "height": 810, "deviceScaleFactor": 1.3333333 },
+  "phone": { "width": 390, "height": 844, "deviceScaleFactor": 3 },
+  "fps": 30,
+  "tailHoldSeconds": 3,
+  "personas": {
+    "A": { "name": "Agency admin", "pick": "persona-agency-admin" },
+    "S": { "name": "Scheduler", "pick": "persona-scheduler" },
+    "F": { "name": "Cedar Ridge Health facility manager", "pick": "persona-facility-manager" },
+    "C": { "name": "ICU nurse", "pick": "persona-icu-nurse", "phone": true }
+  },
+  "guards": {
+    "forbiddenText": ["simulated", "stub", "mock", "TODO", "coming soon", "not configured", "localhost", "Demo-pass-2026", "proof of concept", "undefined", "NaN"]
+  }
+}

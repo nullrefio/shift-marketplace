@@ -1,0 +1,9 @@
+node_modules/
+out/
+capture/out/
+capture/.auth/
+capture/run.log
+public/clips/
+public/audio/
+remotion/props.json
+audio/

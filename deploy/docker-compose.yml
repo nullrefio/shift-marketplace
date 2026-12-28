@@ -1,0 +1,87 @@
+# Self-contained stack for one Linux server: database, migrations, demo data, API and a web server with automatic HTTPS.
+# deploy.ps1 uploads this next to the published app. SITE_ADDRESS and PUBLIC_URL come from site.env (written by deploy.ps1);
+# POSTGRES_PASSWORD and JWT_SIGNING_KEY come from .env (generated once on the server by server.sh).
+name: ${PROJECT_NAME:-shiftmarketplace}
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: shifts
+      POSTGRES_USER: shifts
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?missing from .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shifts"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # One-off: applies EF Core migrations, then exits. The API waits for it.
+  migrate:
+    build:
+      context: ./migrations
+      dockerfile: ../Dockerfile.migrations
+    environment:
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=shifts;Username=shifts;Password=${POSTGRES_PASSWORD}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # Demo data. Runs only on request (deploy.ps1 -Action seed). Needs an empty database.
+  seed:
+    profiles: ["demo"]
+    build:
+      context: ./seed
+      dockerfile: ../Dockerfile.seed
+    environment:
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=shifts;Username=shifts;Password=${POSTGRES_PASSWORD}
+      Notifications__PublicBaseUrl: ${PUBLIC_URL}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  api:
+    build:
+      context: ./api
+      dockerfile: ../Dockerfile.api
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=shifts;Username=shifts;Password=${POSTGRES_PASSWORD}
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:?missing from .env}
+      Cors__Origins__0: ${PUBLIC_URL}
+      # Email, text and push are simulated: nothing leaves the server.
+      Notifications__PushEnabled: "true"
+      Notifications__EmailEnabled: "true"
+      Notifications__SmsEnabled: "true"
+      Notifications__PublicBaseUrl: ${PUBLIC_URL}
+      Transports__Email: Simulated
+      Transports__Sms: Simulated
+      Transports__Push: Simulated
+      # Only one API instance may run the scheduled jobs.
+      RecurringJobs__Enabled: "true"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./web:/srv:ro
+      - caddy_data:/data
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  caddy_data:

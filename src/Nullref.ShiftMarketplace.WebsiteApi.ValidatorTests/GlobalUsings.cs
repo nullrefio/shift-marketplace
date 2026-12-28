@@ -1,0 +1,11 @@
+global using System.ComponentModel.DataAnnotations;
+global using System.Reflection;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Mvc;
+global using Nullref.ShiftMarketplace.WebsiteApi.Controllers;
+global using Nullref.ShiftMarketplace.WebsiteApi.Security;
+global using Swashbuckle.AspNetCore.Annotations;
+global using Xunit;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.AspNetCore.Mvc.Routing;
+global using Nullref.ShiftMarketplace.DataStorage.Services.Core;

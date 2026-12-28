@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift Marketplace: feature tour</title>
+<style>
+  :root { --bg:#fafaf7; --fg:#1d2327; --muted:#5b666e; --card:#fff; --line:#dcdfe2; --accent:#1c5d99; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14181b; --fg:#e8eaec; --muted:#9aa5ad; --card:#1d2327; --line:#2f373d; --accent:#7ab6ec; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, sans-serif; }
+  main { max-width:56rem; margin:0 auto; padding:2rem 1rem 4rem; }
+  h1 { font-size:1.9rem; margin:0 0 .25rem; } h2 { margin:2.2rem 0 .5rem; font-size:1.3rem; }
+  p.lead { color:var(--muted); margin:0 0 1rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:1rem 1.25rem; margin:.75rem 0; }
+  .card h3 { margin:.1rem 0 .4rem; font-size:1.05rem; } ul { margin:.3rem 0; padding-left:1.2rem; }
+  nav a { color:var(--accent); margin-right:1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Shift Marketplace</h1>
+  <p class="lead">Fill every shift. See every dollar.</p>
+  <p>A per diem marketplace for nurses and therapists: facilities post, credentialed clinicians nearby claim by app or text, and you see revenue, margin and savings in real time.</p>
+  <nav aria-label="On this page"><a href="#who">Who uses it</a><a href="#fill">Fill faster</a><a href="#compliance">Stay compliant</a><a href="#value">Prove the value</a><a href="#day">The shift day</a></nav>
+
+  <h2 id="who">Who uses it</h2>
+  <div class="card"><h3>Agency owners</h3>
+    <ul>
+      <li><strong>Executive dashboard:</strong> revenue, margin, missed revenue, fill rate and time to fill, with the trend behind each.</li>
+      <li><strong>Forecast:</strong> the weeks ahead against what the facilities usually need, and the incentive worth offering on a hard shift.</li>
+      <li><strong>&ldquo;Why wasn't this clinician offered it?&rdquo;</strong> shows every requirement, met or not, in plain words.</li>
+    </ul></div>
+  <div class="card"><h3>Facilities</h3>
+    <ul>
+      <li><strong>Post shifts:</strong> one shift, or a weekly grid. Rates default from the rate card, and an incentive is a separate, visible line.</li>
+      <li><strong>Fill board:</strong> open, requested, filled and unfilled shifts, the escalation timeline for each, and swaps waiting for approval.</li>
+      <li><strong>Float pool:</strong> the facility's own clinicians are offered a shift before the agency is.</li>
+      <li><strong>Savings and budget:</strong> what was saved against agency and overtime rates, and spend against the monthly budget.</li>
+      <li><strong>Business review and compliance export,</strong> monthly, on the page, by email and as a PDF.</li>
+    </ul></div>
+  <div class="card"><h3>Clinicians (built for a phone)</h3>
+    <ul>
+      <li><strong>Shifts for me:</strong> open shifts they qualify for, as a list or on a map, with pay and distance.</li>
+      <li><strong>Reply YES</strong> to a text offer to book, or claim from the app. Some facilities book instantly; others review requests first.</li>
+      <li><strong>Earnings and instant pay:</strong> what each worked shift pays, and pay taken early to a debit card.</li>
+      <li><strong>Swaps:</strong> offer a booked shift to a colleague, or take one that was offered.</li>
+      <li><strong>Credentials:</strong> upload a card or licence and see its review status.</li>
+    </ul></div>
+
+  <h2 id="fill">Fill faster</h2>
+  <div class="card"><ul>
+    <li><strong>Escalation</strong> runs on a schedule each facility sets: favourites, the float pool, every eligible clinician, a wider radius, an added incentive, then an alert to the agency team.</li>
+    <li><strong>Recommended incentive</strong> comes from what similar shifts took, and shows the figures behind it.</li>
+    <li><strong>Offers by text, email and push,</strong> within quiet hours and a daily limit per clinician, with consent recorded and STOP honoured.</li>
+    <li>Two people tapping at the same moment still produce exactly one booking.</li>
+  </ul></div>
+
+  <h2 id="compliance">Stay compliant</h2>
+  <div class="card"><ul>
+    <li>Discipline, certifications, experience in the unit, availability, overlapping bookings, travel radius and facility blocks are all checked on the shift's date.</li>
+    <li>Re-checked when a clinician claims and again 24 hours before the shift, so a lapsed certification is caught in time.</li>
+    <li><strong>Expiry radar</strong> lists credentials running out in 30, 60 and 90 days and the booked shifts at risk.</li>
+    <li><strong>Audit log</strong> of every posting, booking, cancellation and sign-off, and a <strong>compliance export</strong> of the credentials held on each shift date.</li>
+  </ul></div>
+
+  <h2 id="value">Prove the value</h2>
+  <div class="card"><ul>
+    <li><strong>Executive dashboard</strong> for the agency, and a <strong>value page</strong> for each facility.</li>
+    <li><strong>Savings</strong> are measured against a baseline the agency and the facility can both see.</li>
+    <li><strong>Business review</strong> each month, per facility.</li>
+  </ul></div>
+
+  <h2 id="day">The shift day</h2>
+  <div class="card"><ul>
+    <li><strong>Arrival details:</strong> how to get in, where to park, who to ask for, and an orientation note on a first shift.</li>
+    <li><strong>Messages:</strong> one thread per booking between clinician and facility.</li>
+    <li><strong>Check-in and check-out</strong> record how far from the facility the clinician was; outside the facility's radius they are asked to confirm.</li>
+    <li><strong>Sign-off:</strong> the facility confirms the hours or adjusts them with a reason, and an unsigned shift is confirmed automatically after 48 hours.</li>
+    <li><strong>Cancellations and no-shows</strong> follow each facility's windows, are recorded in the clinician's reliability history, and people are told what will happen before they confirm.</li>
+  </ul></div>
+
+  <h2>Trying it</h2>
+  <p>The sample data holds several months of shifts across several facilities, in every state a shift can be in. Sign in as any sample account; the names and the shared password are listed in the technical notes.</p>
+</main>
+</body>
+</html>

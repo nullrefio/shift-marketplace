@@ -1,0 +1,220 @@
+{
+ "voice": "Kore",
+ "stylePrompt": "Read for a professional business video.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "project": "cosmic-dialect-512206-p1",
+ "aliases": {
+  "shiftmarketplace.cc": "shiftmarketplace dot C C",
+  "ICU": "I C U",
+  "RN": "R N"
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "section": "",
+   "secs": 6,
+   "line": "Every open shift is revenue waiting to happen. Shift Marketplace fills it, and shows you what it earned.",
+   "caption": "Fill every shift. See every dollar."
+  },
+  {
+   "id": "s2",
+   "section": "Insight",
+   "secs": 10,
+   "line": "Owners start here: revenue, gross margin, fill rate and time to fill, live, by facility and month.",
+   "caption": "Revenue, margin, fill rate, time to fill"
+  },
+  {
+   "id": "s3",
+   "section": "Insight",
+   "secs": 9,
+   "line": "Missed revenue shows what unfilled shifts cost you, and the heatmap shows exactly where demand goes unmet.",
+   "caption": "What unfilled shifts cost, and where"
+  },
+  {
+   "id": "s4",
+   "section": "Insight",
+   "secs": 8,
+   "line": "Thin supply is flagged days ahead, and you can see which incentives actually fill shifts.",
+   "caption": "Shifts at risk, and what fills them"
+  },
+  {
+   "id": "s5",
+   "section": "Fill",
+   "secs": 10,
+   "line": "Facilities post a week in a minute, starting from the forecast, with a recommended incentive from their own history.",
+   "caption": "Post a week from the forecast"
+  },
+  {
+   "id": "s6",
+   "section": "Fill",
+   "secs": 9,
+   "line": "Each shift goes to their favourites first, then their own float pool, then the wider network, automatically.",
+   "caption": "Favourites, then float pool, then the network"
+  },
+  {
+   "id": "s7",
+   "section": "Compliance",
+   "secs": 7,
+   "line": "Only clinicians who meet every requirement on the day of the shift are offered it, and you can see why anyone wasn't.",
+   "caption": "Why she wasn't offered it"
+  },
+  {
+   "id": "s8",
+   "section": "Fill",
+   "secs": 10,
+   "line": "Clinicians get the offer by text and email. One reply books it.",
+   "caption": "The offer arrives by text and email"
+  },
+  {
+   "id": "s9",
+   "section": "Fill",
+   "secs": 6,
+   "line": "Reply YES, and it's booked.",
+   "caption": "Reply YES. Booked."
+  },
+  {
+   "id": "s10",
+   "section": "Fill",
+   "secs": 7,
+   "line": "The facility sees the shift filled, and how long it took.",
+   "caption": "Filled, with the time it took"
+  },
+  {
+   "id": "s11",
+   "section": "Shift day",
+   "secs": 8,
+   "line": "On their phone, clinicians see shifts that fit them, on a list or a map.",
+   "caption": "Shifts that fit, on a list or a map",
+   "phone": true
+  },
+  {
+   "id": "s12",
+   "section": "Shift day",
+   "secs": 8,
+   "line": "Every booked shift carries arrival details and a direct line to the unit.",
+   "caption": "Arrival details and a line to the unit",
+   "phone": true
+  },
+  {
+   "id": "s13",
+   "section": "Shift day",
+   "secs": 8,
+   "line": "Check-in confirms they're on site.",
+   "caption": "Check in, location confirmed",
+   "phone": true
+  },
+  {
+   "id": "s14",
+   "section": "Shift day",
+   "secs": 7,
+   "line": "The charge nurse signs off the hours, so timesheets are right the first time.",
+   "caption": "Hours signed off at the facility"
+  },
+  {
+   "id": "s15",
+   "section": "Shift day",
+   "secs": 8,
+   "line": "Clinicians see what they've earned, and can get paid the same day.",
+   "caption": "Earnings, and paid the same day",
+   "phone": true
+  },
+  {
+   "id": "s16",
+   "section": "Shift day",
+   "secs": 6,
+   "line": "Can't make it? They offer the shift to a qualified colleague instead of cancelling.",
+   "caption": "Offer the shift to a colleague",
+   "phone": true
+  },
+  {
+   "id": "s17",
+   "section": "Compliance",
+   "secs": 8,
+   "line": "Credentials are uploaded from the phone, reviewed, and tracked before they expire.",
+   "caption": "Credentials reviewed and tracked"
+  },
+  {
+   "id": "s18",
+   "section": "Fill",
+   "secs": 7,
+   "line": "Facilities bring their own float pool and fill from it first.",
+   "caption": "Their own float pool, first"
+  },
+  {
+   "id": "s19",
+   "section": "Insight",
+   "secs": 10,
+   "line": "Facilities see their savings against agency and overtime, and spend against budget, every day.",
+   "caption": "Savings against agency and overtime"
+  },
+  {
+   "id": "s20",
+   "section": "Insight",
+   "secs": 8,
+   "line": "And every month, a business review is ready to print or send.",
+   "caption": "The monthly business review"
+  },
+  {
+   "id": "s21",
+   "section": "Compliance",
+   "secs": 6,
+   "line": "Every shift has an audit trail, ready for survey.",
+   "caption": "An audit trail for every shift"
+  },
+  {
+   "id": "s22",
+   "section": "Insight",
+   "secs": 7,
+   "line": "The forecast shows next month's shortfall while there's still time to recruit.",
+   "caption": "Next month's shortfall, in advance"
+  },
+  {
+   "id": "s23",
+   "section": "Control",
+   "secs": 8,
+   "line": "Messages, escalation rules and channels are yours to set, no developer needed.",
+   "caption": "Messages and rules you control"
+  },
+  {
+   "id": "s24",
+   "section": "",
+   "secs": 5,
+   "line": "Shift Marketplace. See it live at shiftmarketplace dot C C.",
+   "caption": "shiftmarketplace.cc"
+  }
+ ],
+ "cuts": {
+  "Walkthrough": {
+   "key": "line",
+   "scale": 1,
+   "w": 1920,
+   "h": 1080,
+   "scenes": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+global using System.ComponentModel.DataAnnotations;
+global using MediatR;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Mvc;
+global using Nullref.Common.ModelBases;
+global using Nullref.Common.ModelBases.Models;
+global using Nullref.ShiftMarketplace.Domain.Types;
+global using Nullref.ShiftMarketplace.Infrastructure;
+global using Nullref.ShiftMarketplace.WebsiteApi.Security;
+global using Swashbuckle.AspNetCore.Annotations;

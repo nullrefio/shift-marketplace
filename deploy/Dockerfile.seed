@@ -1,0 +1,5 @@
+# Runtime-only image for the demo data generator (Nullref.ShiftMarketplace.MockData.TestHarness). Only the `demo` compose profile uses it.
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+COPY . .
+ENTRYPOINT ["dotnet", "Nullref.ShiftMarketplace.MockData.TestHarness.dll"]

@@ -1,0 +1,12 @@
+global using System.Collections.ObjectModel;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Logging;
+global using Nullref.Common.DependencyInjection;
+global using Nullref.Common.Logging;
+global using Nullref.Common.ModelBases;
+global using Nullref.ShiftMarketplace.DataStorage;
+global using Nullref.ShiftMarketplace.Domain.Types;
+global using Nullref.ShiftMarketplace.Infrastructure;
+global using DbEntity = Nullref.ShiftMarketplace.DataStorage.Entity;
